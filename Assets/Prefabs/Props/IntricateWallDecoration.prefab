@@ -56,6 +56,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: IntricateWallDecoration
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 667115c35cda9f84b93ee899c38ad8c2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
