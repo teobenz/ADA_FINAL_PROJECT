@@ -18,7 +18,7 @@ public class LaserScript : MonoBehaviour
     {
         if (Physics.Raycast(transform.position, transform.forward, out RaycastHit hit, 100))
         {
-            if (hit.transform.CompareTag("Player"))
+            if (hit.collider.CompareTag("Player"))
             {
                 SceneManager.LoadScene(SceneManager.GetActiveScene().name);
             }
