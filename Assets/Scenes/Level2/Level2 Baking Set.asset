@@ -192,8 +192,8 @@ MonoBehaviour:
             elementCount: 1
         m_Asset: {fileID: 4900000, guid: e31b7c1bd52be1b48b59e73824258e54, type: 3}
       cellProbeOcclusionDataAsset:
-        m_AssetGUID: 0d0f2e600b56a7d4b902a621b31f3511
-        m_StreamableAssetPath: APVStreamingAssets\89198cc8d475b6847b3bf57d682e14f1\0d0f2e600b56a7d4b902a621b31f3511.bytes
+        m_AssetGUID: 
+        m_StreamableAssetPath: APVStreamingAssets\89198cc8d475b6847b3bf57d682e14f1\.bytes
         m_ElementSize: 0
         m_StreamableCellDescs:
           m_Keys: 0000000009000000030000000c0000000a0000000d000000
