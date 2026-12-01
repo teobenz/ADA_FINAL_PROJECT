@@ -39,6 +39,17 @@ public class PauseMenuController : MonoBehaviour
         cameraController.paused = paused;
     }
 
+    private void OnApplicationFocus(bool focus)
+    {
+        if (!focus)
+        {
+            Cursor.lockState = CursorLockMode.None;
+            Time.timeScale = 0f;
+            pauseMenu.SetActive(true);
+            paused = true;
+        }
+    }
+
     public void onResume()
     {
         pauseMenu.SetActive(false);

@@ -47,6 +47,12 @@ public class WalkController : MonoBehaviour
     {
         if (paused) return;
 
+        if (rb.linearVelocity.y > 5)
+        {
+            Debug.Log(rb.linearVelocity.y);
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, 5, rb.linearVelocity.z);
+        }
+
         if (Physics.Raycast(transform.position, -transform.up, out RaycastHit hit, 1.2f * transform.localScale.y, groundLayer))
         {
             if (hit.collider.gameObject == grabScript.grabbedObject)
