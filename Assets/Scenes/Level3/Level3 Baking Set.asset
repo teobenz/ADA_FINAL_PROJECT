@@ -342,7 +342,7 @@ MonoBehaviour:
             elementCount: 3
           - offset: 0
             elementCount: 1
-        m_Asset: {fileID: 4900000, guid: 9c060f271f09d4649ace6fdcec3756c2, type: 3}
+        m_Asset: {fileID: 0}
   cellBricksDataAsset:
     m_AssetGUID: 97f50d899172e8f4c8b8923fd37fb005
     m_StreamableAssetPath: APVStreamingAssets\6f2abcf9d2bac6442b42e2304f19d571\97f50d899172e8f4c8b8923fd37fb005.bytes
