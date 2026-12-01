@@ -102,7 +102,7 @@ public class crusherController : MonoBehaviour
         }
         activated = false;
         float returnSpeed = (groundPosition - startPosition).magnitude / (intervalTime*6f/10f);
-        while ((transform.position - startPosition).magnitude > 0.1f)
+        while ( transform.position.y < startPosition.y)
         {
             transform.position += new Vector3(0, returnSpeed * Time.deltaTime, 0);
             yield return new WaitForEndOfFrame();

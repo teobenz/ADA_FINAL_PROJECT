@@ -18,6 +18,7 @@ public class ButtonScript : MonoBehaviour, iInteractable
 
     private void Update()
     {
+        if (collisions < 0) collisions = 0;
         if (collisions == 0 && myCoroutine == null)
         {
             activated = false;
